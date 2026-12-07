@@ -1,0 +1,25 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.npm-cache/
+apps/api/staywize.db
+node_modules/
+.next/
+.next-audit/
+.next-*/
+playwright-report/
+test-results/
+
+# Local environment files and generated artifacts
+**/.env
+**/.env.*
+!**/.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
